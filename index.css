@@ -1,0 +1,267 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: linear-gradient(135deg, #fff8e7, #ffe6b3);
+    min-height: 100vh;
+}
+
+
+
+
+#flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heading{
+    background-color: rgb(244, 159, 79);
+    
+    height: 100px;
+    border: 2px solid black;
+    margin: 10px 10px 10px 10px;
+    border-radius: 20px;
+}
+.template{
+    opacity: 0.7;
+}
+
+.fields{
+
+height: 750px;
+background-color: rgb(150, 150, 147);
+margin: 10px;
+border-radius: 5px;
+
+}
+.fh{
+    padding-top: 10px;
+    margin-bottom: 30px;
+}
+
+.field1,.field2,.field3,.field4,.field5,.field6{
+    width: 300px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    
+    border: 1px solid orange;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+.boxes1,.boxes2{
+    height: 40%;
+    justify-content: space-evenly;
+    gap: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+    
+}
+h3{
+    display: flex;
+    justify-content: center;
+    color: rgb(30, 1, 88);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+img{
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    object-position: center;
+     position: relative;
+  left: 15px;
+ bottom: 10px;
+    
+}
+
+.techImg{
+   
+  position: relative;
+  left: 10px;
+ bottom: 10px;
+}
+
+.riddlesImg{
+    left: 20px;
+}
+.cricketImg{
+    transform: scale(0.80);
+}
+
+
+
+
+/* Zoom only the hovered field */
+.field1:hover,
+.field2:hover,
+.field3:hover,
+.field4:hover,
+.field5:hover,
+.field6:hover {
+    transform: scale(1.1);
+    z-index: 2;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+
+.rules-section {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  border: 2px solid orange;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+.rules-section h2 {
+  text-align: center;
+  color: #1e0158;
+  margin-bottom: 15px;
+}
+
+.rules-section ul {
+  list-style-type: square;
+  line-height: 1.8;
+  color: #333;
+}
+.start-btn ,.nxt-btn{
+  background-color: rgb(235, 142, 55);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+}
+
+.start-btn:hover,.nxt-btn:hover {
+  background-color: darkorange;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+
+.start,.next{
+    height: 50px;
+    width: 100%;
+  
+}
+.backToHomeBtn {
+    background-color: #f49f4f; /* orange-ish color */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.backToHomeBtn:hover {
+    background-color: #e68a2e;
+    transform: scale(1.05);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3);
+}
+
+
+.nxt-btn{
+  position: relative;
+  left: 70%;
+  top: 5px;
+}
+
+.question{
+    height: 100px;
+  
+    background-color: white;
+    border: 2px;
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 1.9rem;
+}
+#optionsid{
+    height: 400px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    margin: 20px;
+    
+    
+}
+
+.option1,.option2,.option3,.option4{
+    height: 70px;
+    width: 500px;
+    background-color: rgb(217, 136, 54);
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid black;
+    margin-top: 20px;
+    position: relative;
+    left: 32%;
+
+  
+}
+
+.option1:hover,.option2:hover,.option3:hover,.option4:hover{
+    transform: scale(1.05);
+}
+input[type="checkbox"] {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  accent-color: #4CAF50; /* modern browsers */
+  transition: transform 0.2s ease;
+  position: relative;
+  top: 5px;
+  right: 10px;
+}
+
+input[type="checkbox"]:hover {
+  transform: scale(1.2);
+}
+
+    /* .circle{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #ffffff;
+      position: relative;
+      left: 700px;
+      bottom:350px;
+      
+
+    }
+
+    .circle {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 10px solid #000000;
+      border-top-color: rgb(217, 136, 54);
+      animation: spin 30s linear forwards;
+      animation-iteration-count: calc(10);
+    }
+
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    } */
